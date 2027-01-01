@@ -7,19 +7,19 @@ class DarkhuntInspect < Formula
   on_macos do
     depends_on arch: :arm64
     on_arm do
-      url "https://github.com/darkhunt-security/darkhunt-inspect-installer/releases/download/v0.43.0/darkhunt-inspect-darwin-arm64"
-      sha256 "5933b53e1a9346d829f1b4c0b3c29b6b52283771cfa5bce071a5e1f063951ced"
+      url "https://github.com/darkhunt-security/darkhunt-inspect-installer/releases/download/v0.44.0/darkhunt-inspect-darwin-arm64"
+      sha256 "7752cef3240738113bcf3f3c1ce6b4a35f8c2720057f2b6125a457aaaf55c65b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/darkhunt-security/darkhunt-inspect-installer/releases/download/v0.43.0/darkhunt-inspect-linux-arm64"
-      sha256 "cbdb573bcf77ff0046c835d240889681d293c60623565f0014bcb3aa67342d37"
+      url "https://github.com/darkhunt-security/darkhunt-inspect-installer/releases/download/v0.44.0/darkhunt-inspect-linux-arm64"
+      sha256 "de28b151c9bcff9a6afa4e76dfee346e531b4775fd0b33ae583a4ca84a955c2d"
     end
     on_intel do
-      url "https://github.com/darkhunt-security/darkhunt-inspect-installer/releases/download/v0.43.0/darkhunt-inspect-linux-amd64"
-      sha256 "9f3309d2deb6700cb2de48498842110bc84bcac560bfde94618262153811fc42"
+      url "https://github.com/darkhunt-security/darkhunt-inspect-installer/releases/download/v0.44.0/darkhunt-inspect-linux-amd64"
+      sha256 "bdaf4a984f4cf9a77fd74ad9ce85d5f33cb85ff93f2f4b71c43db7f0bc3dcfa7"
     end
   end
 
